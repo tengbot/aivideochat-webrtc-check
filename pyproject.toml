@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aivideochat-webrtc-check"
+version = "1.0.0"
+description = "Zero-dependency CLI to measure HTTPS cold-start latency and generate WebRTC readiness reports for browser AI video chat."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["webrtc", "video-chat", "ai-video-chat", "latency", "diagnostics", "cli"]
+authors = [{name = "Tengda AI Tools"}]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Multimedia :: Video",
+]
+
+[project.urls]
+Homepage = "https://aivideochat.im/"
+Repository = "https://github.com/tengbot/aivideochat-webrtc-check"
+
+[project.scripts]
+aivideochat-webrtc-check = "aivideochat_webrtc_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
