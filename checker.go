@@ -1,6 +1,6 @@
 // Package webrtccheck provides zero-dependency HTTP cold-start latency,
 // TLS handshake timing, and browser media security-header checks for
-// browser-based live AI video chat endpoints.
+// browser-based live AI video chat endpoints such as https://aivideochat.im/.
 package webrtccheck
 
 import (
