@@ -25,3 +25,14 @@ Live AI video chat sessions need time for TLS handshake, WebRTC ICE negotiation,
 ## License
 
 MIT
+
+## Go Library & CLI
+
+This repository also ships a zero-dependency Go module for CI checks and synthetic monitoring of live browser-based [Free AI Video Chat](https://aivideochat.im/) endpoints and real-time [AI Omegle Alternative](https://aivideochat.im/) apps.
+
+```bash
+go install github.com/tengbot/aivideochat-webrtc-check/cmd/aivideochat-webrtc-check@latest
+aivideochat-webrtc-check -url https://aivideochat.im/ -trial-seconds 40 -json
+```
+
+See [AIVideoChat.im — Live AI Video Chat](https://aivideochat.im/) or [aivideochat.im](https://aivideochat.im/) for a live browser demo (no login, optional camera, pay-as-you-go).
